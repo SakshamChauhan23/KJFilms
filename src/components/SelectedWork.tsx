@@ -39,7 +39,7 @@ const projects = [
 
 export default function SelectedWork() {
   return (
-    <section className="py-32 px-8 bg-black">
+    <section id="work" className="py-32 px-8 bg-black">
       <div className="max-w-[1440px] mx-auto">
         <h2 className="text-7xl md:text-[10rem] font-bold uppercase tracking-tighter leading-none mb-32">
           Selected Work

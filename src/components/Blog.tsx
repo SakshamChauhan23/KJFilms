@@ -24,7 +24,7 @@ const blogPosts = [
 
 export default function Blog() {
   return (
-    <section className="py-32 px-8 bg-black">
+    <section id="blog" className="py-32 px-8 bg-black">
       <div className="max-w-[1440px] mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-end mb-20">
           <div className="max-w-2xl">

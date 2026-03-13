@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="max-w-[1440px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-20 mb-32">
           <div className="md:col-span-2">
-            <h2 className="text-6xl font-bold uppercase tracking-tighter mb-12">PLAY X</h2>
+            <h2 className="text-6xl font-bold uppercase tracking-tighter mb-12">KJ FILMS</h2>
             <div className="flex gap-4 mb-12">
               <a className="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition-all" href="#">
                 <span className="material-symbols-outlined text-sm">public</span>
@@ -17,7 +17,7 @@ export default function Footer() {
               </a>
             </div>
             <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest leading-relaxed">
-              Copyright © Play X | Designed by BRIX Templates<br/>Powered by Webflow
+              Copyright © KJ Films | Designed with passion
             </p>
           </div>
           <div>

@@ -9,7 +9,7 @@ const clients = [
 
 export default function Clients() {
   return (
-    <section className="py-32 px-8 bg-black">
+    <section id="clients" className="py-32 px-8 bg-black">
       <div className="max-w-[1440px] mx-auto text-center">
         <h2 className="text-5xl font-bold uppercase tracking-tighter mb-4">Our Clients</h2>
         <p className="text-xs text-gray-400 max-w-lg mx-auto font-light mb-20">

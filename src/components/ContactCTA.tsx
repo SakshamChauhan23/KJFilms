@@ -1,6 +1,6 @@
 export default function ContactCTA() {
   return (
-    <section className="py-32 px-8">
+    <section id="contact" className="py-32 px-8">
       <div className="max-w-[1440px] mx-auto bg-[#111] p-24 relative overflow-hidden group cursor-pointer">
         <div className="relative z-10">
           <div className="flex items-center justify-between mb-24">
