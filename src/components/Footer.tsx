@@ -1,10 +1,18 @@
+import Image from "next/image";
+
 export default function Footer() {
   return (
     <footer className="bg-black pt-40 pb-20 px-8 border-t border-white/10">
       <div className="max-w-[1440px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-20 mb-32">
           <div className="md:col-span-2">
-            <h2 className="text-6xl font-bold uppercase tracking-tighter mb-12">KJ FILMS</h2>
+            <Image 
+              src="/logo.png" 
+              alt="KJ Films" 
+              width={600} 
+              height={200}
+              className="h-48 w-auto mb-12"
+            />
             <div className="flex gap-4 mb-12">
               <a className="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition-all" href="#">
                 <span className="material-symbols-outlined text-sm">public</span>
