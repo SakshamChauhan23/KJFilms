@@ -1,14 +1,14 @@
 const testimonials = [
   {
-    quote: "KJ Films transformed our vision into something more cinematic than we ever imagined. Their eye for detail is unmatched in the industry.",
-    author: "Marcus Reed",
-    role: "CMO, TechGlobal",
+    quote: "KJFilms took our restaurant's social media to a whole new level. The reels they created brought in so many new customers — people literally showed up saying they found us through our videos.",
+    author: "Tostadas SJ",
+    role: "Restaurant, San Jose CA",
     featured: true
   },
   {
-    quote: "The efficiency and creative output of this agency is extraordinary. They are our go-to partner for all global campaigns.",
-    author: "Sara Jenkins",
-    role: "Producer, Pulse Media",
+    quote: "Working with KJFilms was seamless from start to finish. They captured our job sites in a way that truly reflects the quality of our work. Our brand has never looked better.",
+    author: "Grasshopper Builders Inc.",
+    role: "Construction Company, CA",
     featured: false
   }
 ];
@@ -29,7 +29,7 @@ export default function Testimonials() {
           <div className="grid grid-cols-1 gap-6">
             <div className="aspect-video bg-[#111] overflow-hidden">
               <img
-                alt="Testimonial"
+                alt="KJFilms Production"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                 src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=1200&q=80"
               />
@@ -37,16 +37,16 @@ export default function Testimonials() {
             <div className="grid grid-cols-2 gap-6">
               <div className="aspect-square bg-[#111] overflow-hidden">
                 <img
-                  alt="Testimonial"
+                  alt="KJFilms On Set"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                  src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=800&q=80"
+                  src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&q=80"
                 />
               </div>
               <div className="aspect-square bg-[#111] overflow-hidden">
                 <img
-                  alt="Testimonial"
+                  alt="KJFilms Behind the Scenes"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                  src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&q=80"
+                  src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80"
                 />
               </div>
             </div>

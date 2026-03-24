@@ -29,25 +29,22 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-widest mb-8">Menu</h4>
+            <h4 className="text-xs font-bold uppercase tracking-widest mb-8">Navigation</h4>
             <ul className="flex flex-col gap-4 text-xs font-medium uppercase tracking-widest text-gray-400">
-              <li><a className="hover:text-white transition-colors" href="#">Home (Sales)</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Home</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">About</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Team Member</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Portfolio</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Portfolio Single</a></li>
+              <li><a className="hover:text-white transition-colors" href="/about">About Us</a></li>
+              <li><a className="hover:text-white transition-colors" href="#services">Services</a></li>
+              <li><a className="hover:text-white transition-colors" href="#work">Work</a></li>
+              <li><a className="hover:text-white transition-colors" href="#clients">Clients</a></li>
+              <li><a className="hover:text-white transition-colors" href="#testimonials">Testimonials</a></li>
+              <li><a className="hover:text-white transition-colors" href="#contact-form">Contact Us</a></li>
             </ul>
           </div>
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-widest mb-8">Utility Pages</h4>
+            <h4 className="text-xs font-bold uppercase tracking-widest mb-8">Get In Touch</h4>
             <ul className="flex flex-col gap-4 text-xs font-medium uppercase tracking-widest text-gray-400">
-              <li><a className="hover:text-white transition-colors" href="#">Coming Soon</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Start Here</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Style Guide</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">404 Not Found</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Password Protected</a></li>
-              <li><a className="hover:text-white transition-colors" href="#">Licenses</a></li>
+              <li><a className="hover:text-white transition-colors" href="mailto:Kjfilmssales@gmail.com">Kjfilmssales@gmail.com</a></li>
+              <li><span>Los Angeles, CA</span></li>
+              <li><a className="hover:text-white transition-colors" href="https://www.instagram.com/kjfilms_official" target="_blank" rel="noopener noreferrer">@kjfilms_official</a></li>
             </ul>
           </div>
         </div>
@@ -66,7 +63,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex gap-4">
-            <span className="text-[10px] font-bold uppercase tracking-widest opacity-30">Auteur Focus v2.0</span>
+            <a href="#contact-form" className="text-[10px] font-bold uppercase tracking-widest opacity-30 hover:opacity-100 transition-opacity">Contact Us</a>
           </div>
         </div>
       </div>
