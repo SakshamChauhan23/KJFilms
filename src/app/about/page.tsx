@@ -58,7 +58,6 @@ export default function AboutPage() {
             <div className="rounded-lg overflow-hidden relative" style={{ height: "480px" }}>
               <iframe
                 src="https://www.instagram.com/reel/DTwRFW0j12U/embed/?autoplay=1&muted=1"
-                allowtransparency="true"
                 allow="encrypted-media; autoplay; clipboard-write"
                 loading="lazy"
                 style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "700px", border: "none", overflow: "hidden" }}
@@ -67,7 +66,6 @@ export default function AboutPage() {
             <div className="rounded-lg overflow-hidden relative mt-8" style={{ height: "480px" }}>
               <iframe
                 src="https://www.instagram.com/reel/DVmwoh1D0uz/embed/?autoplay=1&muted=1"
-                allowtransparency="true"
                 allow="encrypted-media; autoplay; clipboard-write"
                 loading="lazy"
                 style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "700px", border: "none", overflow: "hidden" }}

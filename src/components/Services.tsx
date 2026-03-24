@@ -43,7 +43,6 @@ function ServiceCard({ service }: { service: typeof services[0] }) {
       >
         <iframe
           src={`${service.instagramUrl}embed/?autoplay=1&muted=1`}
-          allowtransparency="true"
           allow="encrypted-media; autoplay; clipboard-write"
           loading="lazy"
           style={{

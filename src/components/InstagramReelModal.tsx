@@ -53,7 +53,6 @@ export default function InstagramReelModal({ isOpen, onClose, reelUrl }: Instagr
             className="w-full h-[600px]"
             frameBorder="0"
             scrolling="no"
-            allowTransparency={true}
             allow="encrypted-media"
           />
         </div>

@@ -52,7 +52,6 @@ export default function SelectedWork() {
               <div className="mb-6 rounded-lg overflow-hidden bg-[#111] relative" style={{ height: "540px" }}>
                 <iframe
                   src={`${project.instagramUrl}embed/?autoplay=1&muted=1`}
-                  allowtransparency="true"
                   allow="encrypted-media; autoplay; clipboard-write"
                   loading="lazy"
                   style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "740px", border: "none" }}
